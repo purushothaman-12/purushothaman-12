@@ -1,0 +1,123 @@
+{
+  "username": "purushothaman-12",
+  "headerName": "LUFFY",
+  "role": "CEO",
+  "location": "Chennai, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "top": 0,
+      "bottom": 1,
+      "left": 0,
+      "right": 1
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building animated square GitHub profile & full-stack apps",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn: scaling Next.js, TypeScript & PostgreSQL architectures",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: tribal-scholar & thozhil-ambassador platforms",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: started building & shipping projects on GitHub",
+      "date": "2026-01"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C", "icon": "siC" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Tailwind CSS", "icon": "siTailwindcss" },
+    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Three.js", "icon": "siThreedotjs" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" }
+  ],
+  "projects": [
+    {
+      "name": "tribal-scholar",
+      "url": "https://github.com/purushothaman-12/tribal-scholar",
+      "description": "India-first scholarship discovery and application tracking platform.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Supabase", "React"]
+    },
+    {
+      "name": "thozhil-ambassador",
+      "url": "https://github.com/purushothaman-12/thozhil-ambassador",
+      "description": "Full-stack ambassador platform built with Prisma, Redis, and motion UI.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Prisma", "Redis"]
+    },
+    {
+      "name": "v1-veronica",
+      "url": "https://github.com/purushothaman-12/v1-veronica",
+      "description": "Interactive web application backed by custom Node.js and Python servers.",
+      "language": "JavaScript",
+      "tags": ["JavaScript", "Node.js", "Python"]
+    },
+    {
+      "name": "concert-dj",
+      "url": "https://github.com/purushothaman-12/concert-dj",
+      "description": "Setlist analyzer and audio toolkit powered by Python and a web UI.",
+      "language": "JavaScript",
+      "tags": ["Python", "JavaScript", "Audio"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@purushothaman_1203",
+      "url": "https://www.instagram.com/purushothaman_1203?gwpx=ZnZzcXJ2eXFsazVj",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@purushothaman-12",
+      "url": "https://github.com/purushothaman-12",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "purushothaman-inbasekar",
+      "url": "https://www.linkedin.com/in/purushothaman-inbasekar-438bba432",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "purushothaman120309@gmail.com",
+      "url": "mailto:purushothaman120309@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
