@@ -278,7 +278,7 @@
     <rect x="66" y="124" width="64" height="14" rx="3.5" fill="#FF5A5E" class="dr9"/>
     <rect x="66" y="106" width="64" height="14" rx="3.5" fill="#FF5A5E" class="dr10"/>
     <rect x="66" y="88" width="64" height="14" rx="3.5" fill="#FF5A5E" class="dr11"/>
-    <text x="98" y="76" text-anchor="middle" font-size="15" font-weight="700" class="t dr12">45</text>
+    <text x="98" y="76" text-anchor="middle" font-size="15" font-weight="700" class="t dr12">43</text>
     <text x="98" y="328" text-anchor="middle" font-size="12.5" font-weight="400" class="s">Commits</text>
     <rect x="175" y="286" width="64" height="14" rx="3.5" fill="#24100F" class="dr3"/>
     <text x="207" y="274" text-anchor="middle" font-size="15" font-weight="700" class="t dr4">0</text>
@@ -297,7 +297,7 @@
     <rect x="500" y="214" width="64" height="14" rx="3.5" fill="#9A1218" class="dr16"/>
     <rect x="500" y="196" width="64" height="14" rx="3.5" fill="#9A1218" class="dr17"/>
     <rect x="500" y="178" width="64" height="14" rx="3.5" fill="#E1141A" class="dr18"/>
-    <text x="532" y="166" text-anchor="middle" font-size="15" font-weight="700" class="t dr19">8</text>
+    <text x="532" y="166" text-anchor="middle" font-size="15" font-weight="700" class="t dr19">7</text>
     <text x="532" y="328" text-anchor="middle" font-size="12.5" font-weight="400" class="s">Repos</text>
   
 </svg>
